@@ -1,0 +1,323 @@
+Country,Year,Region,Category (Table 4),CHN_comm,USA_comm,ChinaAgree,USAgree,gallup_us_pct
+Algeria,2017,MENA,Substitutes for both,30498305.5501027,0.0,0.8314607,0.1348315,32
+Algeria,2018,MENA,Substitutes for both,143536.81193842378,6381.1802,0.8172043,0.1052632,39
+Algeria,2019,MENA,Substitutes for both,0.0,23176.609,0.8089888,0.1318681,34
+Algeria,2020,MENA,Substitutes for both,0.0,126872.27,0.7978723,0.09375,29
+Algeria,2021,MENA,Substitutes for both,,,,,49
+Algeria,2022,MENA,Substitutes for both,,,,,38
+Algeria,2023,MENA,Substitutes for both,,,,,41
+Armenia,2017,Caucasus,Complements US / Sub China,0.0,3224753.439,0.7325581,0.1511628,20
+Armenia,2018,Caucasus,Complements US / Sub China,0.0,2123217.44,0.6774194,0.1684211,22
+Armenia,2019,Caucasus,Complements US / Sub China,0.0,756707.025,0.75,0.1685393,31
+Armenia,2020,Caucasus,Complements US / Sub China,0.0,526080.25,0.6703297,0.1827957,30
+Armenia,2021,Caucasus,Complements US / Sub China,,,,,44
+Armenia,2022,Caucasus,Complements US / Sub China,,,,,27
+Armenia,2023,Caucasus,Complements US / Sub China,,,,,24
+Azerbaijan,2017,Caucasus,Complements US / Sub China,3408478.30573178,2093607.011,0.8505747,0.1724138,28
+Azerbaijan,2018,Caucasus,Complements US / Sub China,12666470.2253804,1780311.5,0.8181818,0.1666667,24
+Azerbaijan,2019,Caucasus,Complements US / Sub China,36742979.1959731,1228540.3,0.8470588,0.1511628,23
+Azerbaijan,2020,Caucasus,Complements US / Sub China,0.0,1074856.1,0.8111111,0.1630435,28
+Azerbaijan,2021,Caucasus,Complements US / Sub China,,,,,40
+Azerbaijan,2022,Caucasus,Complements US / Sub China,,,,,31
+Azerbaijan,2023,Caucasus,Complements US / Sub China,,,,,27
+Belarus,2017,E. Europe,Complements China / Sub US,260862879.23056468,23814.217,0.8214286,0.1309524,53
+Belarus,2018,E. Europe,Complements China / Sub US,706678567.674897,707274.19,0.7912088,0.1075269,56
+Belarus,2019,E. Europe,Complements China / Sub US,74676561.7541668,1315504.41,0.7931034,0.1022727,64
+Belarus,2020,E. Europe,Complements China / Sub US,0.0,0.0,0.787234,0.1041667,59
+Belarus,2021,E. Europe,Complements China / Sub US,,,,,76
+Belarus,2022,E. Europe,Complements China / Sub US,,,,,61
+Belarus,2023,E. Europe,Complements China / Sub US,,,,,52
+Bosnia & Herzegovina,2017,E. Europe,Complements US / Sub China,,,,,32
+Bosnia & Herzegovina,2018,E. Europe,Complements US / Sub China,,,,,38
+Bosnia & Herzegovina,2019,E. Europe,Complements US / Sub China,,,,,45
+Bosnia & Herzegovina,2020,E. Europe,Complements US / Sub China,,,,,40
+Bosnia & Herzegovina,2021,E. Europe,Complements US / Sub China,,,,,43
+Bosnia & Herzegovina,2022,E. Europe,Complements US / Sub China,,,,,33
+Bosnia & Herzegovina,2023,E. Europe,Complements US / Sub China,,,,,42
+Burkina Faso,2017,W. Africa,Complements China / Sub US,0.0,11055169.587,0.8292683,0.1707317,25
+Burkina Faso,2018,W. Africa,Complements China / Sub US,0.0,1211104.626,0.8148148,0.1463415,37
+Burkina Faso,2019,W. Africa,Complements China / Sub US,89342593.9184033,17475883.833,0.8227848,0.1625,35
+Burkina Faso,2020,W. Africa,Complements China / Sub US,58561521.235564135,11858813.4,0.8082192,0.1756757,24
+Burkina Faso,2021,W. Africa,Complements China / Sub US,,,,,33
+Burkina Faso,2022,W. Africa,Complements China / Sub US,,,,,29
+Burkina Faso,2023,W. Africa,Complements China / Sub US,,,,,30
+Central African Republic,2017,C. Africa,Complements US / Sub China,2359306.4000866045,150039.203,0.8115942,0.1449275,55
+Central African Republic,2018,C. Africa,Complements US / Sub China,3555373.911340527,136757.08,0.7195122,0.1309524,57
+Central African Republic,2019,C. Africa,Complements US / Sub China,32601245.999073848,9516334.05,0.6962025,0.1604938,66
+Central African Republic,2020,C. Africa,Complements US / Sub China,0.0,1372271.26,0.627451,0.1346154,64
+Central African Republic,2021,C. Africa,Complements US / Sub China,,,,,80
+Central African Republic,2022,C. Africa,Complements US / Sub China,,,,,63
+Central African Republic,2023,C. Africa,Complements US / Sub China,,,,,76
+Chad,2017,C. Africa,Substitutes for both,4163447.79903204,106739.755,0.7936508,0.1587302,42
+Chad,2018,C. Africa,Substitutes for both,118342619.477837,1187634.692,0.825,0.1219512,54
+Chad,2019,C. Africa,Substitutes for both,0.0,8007923.155,0.8227848,0.1481481,56
+Chad,2020,C. Africa,Substitutes for both,0.0,2766415.524,0.7804878,0.1666667,66
+Chad,2021,C. Africa,Substitutes for both,,,,,70
+Chad,2022,C. Africa,Substitutes for both,,,,,58
+Chad,2023,C. Africa,Substitutes for both,,,,,55
+Colombia,2017,L. America,Complements US / Sub China,165798899.97695243,13339181.303,0.7640449,0.1460674,56
+Colombia,2018,L. America,Complements US / Sub China,0.0,23261352.8471,0.7065217,0.1489362,59
+Colombia,2019,L. America,Complements US / Sub China,455828542.30242026,10685588.89,0.6853933,0.1978022,56
+Colombia,2020,L. America,Complements US / Sub China,87933349.10928212,15904910.492,0.6914894,0.2291667,59
+Colombia,2021,L. America,Complements US / Sub China,,,,,61
+Colombia,2022,L. America,Complements US / Sub China,,,,,78
+Colombia,2023,L. America,Complements US / Sub China,,,,,70
+Congo - Brazzaville,2017,C. Africa,Complements China / Sub US,,,,,24
+Congo - Brazzaville,2018,C. Africa,Complements China / Sub US,,,,,30
+Congo - Brazzaville,2019,C. Africa,Complements China / Sub US,,,,,34
+Congo - Brazzaville,2020,C. Africa,Complements China / Sub US,,,,,43
+Congo - Brazzaville,2021,C. Africa,Complements China / Sub US,,,,,64
+Congo - Brazzaville,2022,C. Africa,Complements China / Sub US,,,,,44
+Congo - Brazzaville,2023,C. Africa,Complements China / Sub US,,,,,46
+Costa Rica,2017,L. America,Complements China / Sub US,18277033.7919763,295199.872,0.7888889,0.1888889,45
+Costa Rica,2018,L. America,Complements China / Sub US,17042143.3014337,225480.922,0.7419355,0.2105263,33
+Costa Rica,2019,L. America,Complements China / Sub US,0.0,187267.012,0.7931034,0.1910112,34
+Costa Rica,2020,L. America,Complements China / Sub US,136161.35817911767,137560329.159,0.7553191,0.2083333,38
+Costa Rica,2021,L. America,Complements China / Sub US,,,,,47
+Costa Rica,2022,L. America,Complements China / Sub US,,,,,34
+Costa Rica,2023,L. America,Complements China / Sub US,,,,,37
+Djibouti,2017,E. Africa,Substitutes for both,254815725.52871,0.0,0.8235294,0.1647059,55
+Djibouti,2018,E. Africa,Substitutes for both,7232006.179432411,0.0,0.7777778,0.1630435,39
+Djibouti,2019,E. Africa,Substitutes for both,0.0,0.0,0.7865169,0.1758242,49
+Djibouti,2020,E. Africa,Substitutes for both,0.0,0.0,0.7888889,0.1521739,32
+Djibouti,2021,E. Africa,Substitutes for both,,,,,43
+Djibouti,2022,E. Africa,Substitutes for both,,,,,56
+Djibouti,2023,E. Africa,Substitutes for both,,,,,63
+Ecuador,2017,L. America,Complements for both,81327354.6094396,134439.4378,0.8068182,0.1136364,28
+Ecuador,2018,L. America,Complements for both,121513031.94107649,2976976.168,0.7849462,0.1894737,32
+Ecuador,2019,L. America,Complements for both,165519532.5452304,2151985.472,0.7865169,0.1758242,34
+Ecuador,2020,L. America,Complements for both,199030.6510628892,222050135.006,0.7553191,0.1770833,34
+Ecuador,2021,L. America,Complements for both,,,,,47
+Ecuador,2022,L. America,Complements for both,,,,,35
+Ecuador,2023,L. America,Complements for both,,,,,33
+Egypt,2017,MENA,Complements for both,652356633.2978188,8445851.629999999,0.7954545,0.1477273,44
+Egypt,2018,MENA,Complements for both,101315252.6882577,8184047.083,0.8043478,0.1276596,52
+Egypt,2019,MENA,Complements for both,3189062791.6837792,25754141.9,0.7977528,0.1428571,47
+Egypt,2020,MENA,Complements for both,0.0,27590773.825,0.7765957,0.1354167,53
+Egypt,2021,MENA,Complements for both,,,,,62
+Egypt,2022,MENA,Complements for both,,,,,63
+Egypt,2023,MENA,Complements for both,,,,,34
+El Salvador,2017,L. America,Complements for both,0.0,2244109.02,0.7931034,0.1609195,59
+El Salvador,2018,L. America,Complements for both,0.0,14000496.171,0.7802198,0.1397849,61
+El Salvador,2019,L. America,Complements for both,665737.0344475401,1292996.229,0.7977528,0.1758242,58
+El Salvador,2020,L. America,Complements for both,0.0,3854517.0,0.7765957,0.1894737,55
+El Salvador,2021,L. America,Complements for both,,,,,71
+El Salvador,2022,L. America,Complements for both,,,,,62
+El Salvador,2023,L. America,Complements for both,,,,,67
+Equatorial Guinea,2017,C. Africa,Complements China / Sub US,686333828.7441996,48.206913,0.7816092,0.1264368,24
+Equatorial Guinea,2018,C. Africa,Complements China / Sub US,1509.251891109672,41001.672,0.7205882,0.1449275,23
+Equatorial Guinea,2019,C. Africa,Complements China / Sub US,490592422.1941645,611454.6140000001,0.9375,0.2352941,44
+Equatorial Guinea,2020,C. Africa,Complements China / Sub US,0.0,0.0,0.7454545,0.2105263,56
+Equatorial Guinea,2021,C. Africa,Complements China / Sub US,,,,,56
+Equatorial Guinea,2022,C. Africa,Complements China / Sub US,,,,,50
+Equatorial Guinea,2023,C. Africa,Complements China / Sub US,,,,,55
+Ethiopia,2017,E. Africa,Complements US / Sub China,872315837.1731218,100714250.476,0.8068182,0.1363636,26
+Ethiopia,2018,E. Africa,Complements US / Sub China,239634669.10124,89755800.921,0.7816092,0.1235955,35
+Ethiopia,2019,E. Africa,Complements US / Sub China,44266769.2334305,161086508.22,0.7977528,0.1538462,41
+Ethiopia,2020,E. Africa,Complements US / Sub China,26228.526117110938,210471534.3,0.7912088,0.1521739,42
+Ethiopia,2021,E. Africa,Complements US / Sub China,,,,,64
+Ethiopia,2022,E. Africa,Complements US / Sub China,,,,,44
+Ethiopia,2023,E. Africa,Complements US / Sub China,,,,,39
+Fiji,2017,Pacific,Complements China / Sub US,12713665.2841483,0.0,0.7738095,0.1309524,50
+Fiji,2018,Pacific,Complements China / Sub US,12944042.430198738,0.0,0.5747126,0.1460674,62
+Fiji,2019,Pacific,Complements China / Sub US,20297.5214040134,0.0,0.744186,0.137931,71
+Fiji,2020,Pacific,Complements China / Sub US,258333.78169582732,0.0,0.7386364,0.1888889,67
+Fiji,2021,Pacific,Complements China / Sub US,,,,,69
+Fiji,2022,Pacific,Complements China / Sub US,,,,,71
+Fiji,2023,Pacific,Complements China / Sub US,,,,,75
+Gabon,2017,C. Africa,Complements China / Sub US,0.0,274172.015,0.7638889,0.1666667,56
+Gabon,2018,C. Africa,Complements China / Sub US,0.0,535095.3999999999,0.75,0.1285714,60
+Gabon,2019,C. Africa,Complements China / Sub US,19745301.3010812,301787.286,0.8214286,0.1162791,62
+Gabon,2020,C. Africa,Complements China / Sub US,0.0,0.0,0.7837838,0.16,52
+Gabon,2021,C. Africa,Complements China / Sub US,,,,,60
+Gabon,2022,C. Africa,Complements China / Sub US,,,,,59
+Gabon,2023,C. Africa,Complements China / Sub US,,,,,58
+Indonesia,2017,SE Asia,Substitutes for both,5891461398.093445,30140066.1777,0.8222222,0.1444444,16
+Indonesia,2018,SE Asia,Substitutes for both,1630403836.4924822,25243636.4696,0.827957,0.1263158,17
+Indonesia,2019,SE Asia,Substitutes for both,952088084.124517,23210324.046,0.8089888,0.1428571,19
+Indonesia,2020,SE Asia,Substitutes for both,180323614.32077107,10827799.535,0.787234,0.1354167,20
+Indonesia,2021,SE Asia,Substitutes for both,,,,,16
+Indonesia,2022,SE Asia,Substitutes for both,,,,,12
+Indonesia,2023,SE Asia,Substitutes for both,,,,,10
+Iraq,2017,MENA,Complements US / Sub China,2081723.89951602,17193767.504,0.8426966,0.1573034,36
+Iraq,2018,MENA,Complements US / Sub China,171707603.600854,28232923.156,0.8369565,0.1382979,27
+Iraq,2019,MENA,Complements US / Sub China,575573430.8567894,39447873.91,0.8089888,0.1318681,32
+Iraq,2020,MENA,Complements US / Sub China,1139692421.71849,30420453.03,0.7956989,0.1684211,24
+Iraq,2021,MENA,Complements US / Sub China,,,,,37
+Iraq,2022,MENA,Complements US / Sub China,,,,,66
+Iraq,2023,MENA,Complements US / Sub China,,,,,53
+Kazakhstan,2017,C. Asia,Substitutes for both,3608427643.014104,0.0,0.8333333,0.1555556,14
+Kazakhstan,2018,C. Asia,Substitutes for both,708748583.1562703,117613.535,0.7934783,0.1489362,14
+Kazakhstan,2019,C. Asia,Substitutes for both,1486590467.629941,145740.09,0.8202247,0.1428571,27
+Kazakhstan,2020,C. Asia,Substitutes for both,633510129.2757299,0.0,0.7849462,0.1684211,25
+Kazakhstan,2021,C. Asia,Substitutes for both,,,,,23
+Kazakhstan,2022,C. Asia,Substitutes for both,,,,,19
+Kazakhstan,2023,C. Asia,Substitutes for both,,,,,24
+Lebanon,2017,MENA,Complements US / Sub China,7776628.705123818,5433729.058,0.8352941,0.1176471,50
+Lebanon,2018,MENA,Complements US / Sub China,0.0,2428929.842,0.8181818,0.1333333,61
+Lebanon,2019,MENA,Complements US / Sub China,13851081.0095491,2869264.3579999995,0.8372093,0.1136364,59
+Lebanon,2020,MENA,Complements US / Sub China,0.0,2797061.77,0.7934783,0.1276596,50
+Lebanon,2021,MENA,Complements US / Sub China,,,,,63
+Lebanon,2022,MENA,Complements US / Sub China,,,,,65
+Lebanon,2023,MENA,Complements US / Sub China,,,,,66
+Malawi,2017,E. Africa,Complements US / Sub China,20942445.13788644,22076549.6588,0.7460317,0.2063492,37
+Malawi,2018,E. Africa,Complements US / Sub China,44874547.95214922,20190393.06,0.7058824,0.1609195,44
+Malawi,2019,E. Africa,Complements US / Sub China,4467421.61217748,9444347.688,0.761194,0.1791045,43
+Malawi,2020,E. Africa,Complements US / Sub China,0.0,13873130.097,0.6987952,0.1882353,61
+Malawi,2021,E. Africa,Complements US / Sub China,,,,,55
+Malawi,2022,E. Africa,Complements US / Sub China,,,,,47
+Malawi,2023,E. Africa,Complements US / Sub China,,,,,38
+Mali,2017,W. Africa,Complements US / Sub China,46209553.863792,12043350.342,0.8181818,0.1363636,22
+Mali,2018,W. Africa,Complements US / Sub China,1062892.05122288,19048620.61,0.8152174,0.1170213,21
+Mali,2019,W. Africa,Complements US / Sub China,0.0,27927992.35,0.8372093,0.125,21
+Mali,2020,W. Africa,Complements US / Sub China,0.0,18007559.6,0.7634409,0.1684211,30
+Mali,2021,W. Africa,Complements US / Sub China,,,,,26
+Mali,2022,W. Africa,Complements US / Sub China,,,,,25
+Mali,2023,W. Africa,Complements US / Sub China,,,,,32
+Mauritania,2017,W. Africa,Complements China / Sub US,19201314.7482791,114732.458,0.8023256,0.1395349,24
+Mauritania,2018,W. Africa,Complements China / Sub US,94954865.5278428,2345503.201,0.8117647,0.1149425,25
+Mauritania,2019,W. Africa,Complements China / Sub US,86606204.3490801,1381619.394,0.8235294,0.1034483,29
+Mauritania,2020,W. Africa,Complements China / Sub US,0.0,1006119.333,0.7934783,0.1382979,38
+Mauritania,2021,W. Africa,Complements China / Sub US,,,,,30
+Mauritania,2022,W. Africa,Complements China / Sub US,,,,,31
+Mauritania,2023,W. Africa,Complements China / Sub US,,,,,37
+Moldova,2017,E. Europe,Complements US / Sub China,4418341.895871089,2415802.8358,0.5172414,0.3103448,18
+Moldova,2018,E. Europe,Complements US / Sub China,0.0,3881934.823,0.5111111,0.3478261,16
+Moldova,2019,E. Europe,Complements US / Sub China,0.0,3665322.507,0.4942529,0.3258427,22
+Moldova,2020,E. Europe,Complements US / Sub China,0.0,8734903.0,0.5531915,0.34375,21
+Moldova,2021,E. Europe,Complements US / Sub China,,,,,42
+Moldova,2022,E. Europe,Complements US / Sub China,,,,,37
+Moldova,2023,E. Europe,Complements US / Sub China,,,,,30
+Mozambique,2017,E. Africa,Complements US / Sub China,359469825.74607366,12112558.568,0.8275862,0.1264368,71
+Mozambique,2018,E. Africa,Complements US / Sub China,13584929.59588476,35528411.535,0.7934783,0.1382979,69
+Mozambique,2019,E. Africa,Complements US / Sub China,7083834.970000676,28304806.91,0.8181818,0.1333333,69
+Mozambique,2020,E. Africa,Complements US / Sub China,116026109.78668724,231639686.15,0.7849462,0.1789474,83
+Mozambique,2021,E. Africa,Complements US / Sub China,,,,,76
+Mozambique,2022,E. Africa,Complements US / Sub China,,,,,74
+Mozambique,2023,E. Africa,Complements US / Sub China,,,,,80
+Myanmar (Burma),2017,SE Asia,Substitutes for both,,,,,30
+Myanmar (Burma),2018,SE Asia,Substitutes for both,,,,,39
+Myanmar (Burma),2019,SE Asia,Substitutes for both,,,,,48
+Myanmar (Burma),2020,SE Asia,Substitutes for both,,,,,44
+Myanmar (Burma),2021,SE Asia,Substitutes for both,,,,,53
+Myanmar (Burma),2022,SE Asia,Substitutes for both,,,,,58
+Myanmar (Burma),2023,SE Asia,Substitutes for both,,,,,58
+Namibia,2017,S. Africa,Complements US / Sub China,30832174.9470778,61540.9456,0.8333333,0.1333333,66
+Namibia,2018,S. Africa,Complements US / Sub China,53707262.74914364,198843.982,0.7802198,0.1397849,65
+Namibia,2019,S. Africa,Complements US / Sub China,1116611.8063441955,202761.04,0.8023256,0.1363636,58
+Namibia,2020,S. Africa,Complements US / Sub China,998701.571382302,18298.443,0.7826087,0.1489362,54
+Namibia,2021,S. Africa,Complements US / Sub China,,,,,65
+Namibia,2022,S. Africa,Complements US / Sub China,,,,,57
+Namibia,2023,S. Africa,Complements US / Sub China,,,,,71
+Pakistan,2017,S. Asia,Complements for both,8435833811.49503,148939406.5,0.8636364,0.1590909,16
+Pakistan,2018,S. Asia,Complements for both,1343547523.747412,165622559.93,0.8461538,0.1290323,19
+Pakistan,2019,S. Asia,Complements for both,277237780.70893407,66105016.6,0.8522727,0.1777778,17
+Pakistan,2020,S. Asia,Complements for both,60764.05263567763,51514995.3,0.8494624,0.1595745,26
+Pakistan,2021,S. Asia,Complements for both,,,,,52
+Pakistan,2022,S. Asia,Complements for both,,,,,36
+Pakistan,2023,S. Asia,Complements for both,,,,,32
+Papua New Guinea,2017,Pacific,Complements China / Sub US,573037769.7361934,0.0,0.6666667,0.137931,20
+Papua New Guinea,2018,Pacific,Complements China / Sub US,39040765.74880361,5174.6938,0.5604396,0.172043,26
+Papua New Guinea,2019,Pacific,Complements China / Sub US,690332.062449441,0.0,0.6296296,0.2321429,31
+Papua New Guinea,2020,Pacific,Complements China / Sub US,4717.8662232100005,0.0,0.6021505,0.2947368,30
+Papua New Guinea,2021,Pacific,Complements China / Sub US,,,,,56
+Papua New Guinea,2022,Pacific,Complements China / Sub US,,,,,42
+Papua New Guinea,2023,Pacific,Complements China / Sub US,,,,,39
+Paraguay,2017,L. America,Complements China / Sub US,0.0,722804.833,0.6333333,0.1888889,47
+Paraguay,2018,L. America,Complements China / Sub US,0.0,435400.078,0.7058824,0.1860465,42
+Paraguay,2019,L. America,Complements China / Sub US,0.0,92706.437,0.7613636,0.1777778,34
+Paraguay,2020,L. America,Complements China / Sub US,0.0,27713.9086,0.7311828,0.1894737,41
+Paraguay,2021,L. America,Complements China / Sub US,,,,,41
+Paraguay,2022,L. America,Complements China / Sub US,,,,,51
+Paraguay,2023,L. America,Complements China / Sub US,,,,,45
+Senegal,2017,W. Africa,Complements for both,10585071.48831065,3541434.209,0.8271605,0.1234568,48
+Senegal,2018,W. Africa,Complements for both,246258452.6768646,1545122.231,0.7777778,0.1521739,52
+Senegal,2019,W. Africa,Complements for both,29852438.628788978,2883726.56,0.816092,0.1573034,53
+Senegal,2020,W. Africa,Complements for both,0.0,15645.1699,0.8202247,0.1868132,69
+Senegal,2021,W. Africa,Complements for both,,,,,65
+Senegal,2022,W. Africa,Complements for both,,,,,52
+Senegal,2023,W. Africa,Complements for both,,,,,55
+Serbia,2017,E. Europe,Complements China / Sub US,,,,,30
+Serbia,2018,E. Europe,Complements China / Sub US,,,,,31
+Serbia,2019,E. Europe,Complements China / Sub US,,,,,31
+Serbia,2020,E. Europe,Complements China / Sub US,,,,,34
+Serbia,2021,E. Europe,Complements China / Sub US,,,,,43
+Serbia,2022,E. Europe,Complements China / Sub US,,,,,37
+Serbia,2023,E. Europe,Complements China / Sub US,,,,,42
+Seychelles,2017,E. Africa,Complements China / Sub US,4658145.29440739,0.0,0.875,0.2,41
+Seychelles,2018,E. Africa,Complements China / Sub US,0.0,0.0,0.8133333,0.1428571,38
+Seychelles,2019,E. Africa,Complements China / Sub US,0.0,0.0,0.8205128,0.1518987,27
+Seychelles,2020,E. Africa,Complements China / Sub US,0.0,0.0,0.7083333,0.2916667,35
+Seychelles,2021,E. Africa,Complements China / Sub US,,,,,37
+Seychelles,2022,E. Africa,Complements China / Sub US,,,,,35
+Seychelles,2023,E. Africa,Complements China / Sub US,,,,,29
+Sierra Leone,2017,W. Africa,Complements US / Sub China,589898101.405853,1746661.9349999998,0.8214286,0.1547619,23
+Sierra Leone,2018,W. Africa,Complements US / Sub China,7290837.335661177,225763.703,0.8,0.1463415,16
+Sierra Leone,2019,W. Africa,Complements US / Sub China,66506470.9165291,104948.3237,0.8235294,0.137931,24
+Sierra Leone,2020,W. Africa,Complements US / Sub China,0.0,820358.56,0.8352941,0.1609195,19
+Sierra Leone,2021,W. Africa,Complements US / Sub China,,,,,25
+Sierra Leone,2022,W. Africa,Complements US / Sub China,,,,,21
+Sierra Leone,2023,W. Africa,Complements US / Sub China,,,,,33
+Suriname,2017,L. America,Complements China / Sub US,378203.6813714485,0.0,0.8227848,0.1012658,41
+Suriname,2018,L. America,Complements China / Sub US,8711217.405183826,0.0,0.7816092,0.1123596,48
+Suriname,2019,L. America,Complements China / Sub US,3856529.0667625424,0.0,0.8275862,0.1136364,46
+Suriname,2020,L. America,Complements China / Sub US,0.0,0.0,0.8,0.1413043,36
+Suriname,2021,L. America,Complements China / Sub US,,,,,43
+Suriname,2022,L. America,Complements China / Sub US,,,,,47
+Suriname,2023,L. America,Complements China / Sub US,,,,,39
+Tajikistan,2017,C. Asia,Complements for both,316596751.838873,3688041.2316,0.8488372,0.1744186,48
+Tajikistan,2018,C. Asia,Complements for both,87711393.26038623,8329230.8,0.7977528,0.1648352,48
+Tajikistan,2019,C. Asia,Complements for both,0.0,6013382.109,0.8372093,0.1494253,52
+Tajikistan,2020,C. Asia,Complements for both,0.0,9515191.0,0.7951807,0.1428571,32
+Tajikistan,2021,C. Asia,Complements for both,,,,,43
+Tajikistan,2022,C. Asia,Complements for both,,,,,43
+Tajikistan,2023,C. Asia,Complements for both,,,,,53
+Tanzania,2017,E. Africa,Complements US / Sub China,15032629.102720402,47042437.13965,0.8275862,0.137931,62
+Tanzania,2018,E. Africa,Complements US / Sub China,103128670.44656555,77395219.812,0.816092,0.08988764,57
+Tanzania,2019,E. Africa,Complements US / Sub China,17096126.22396328,26641116.68,0.8307692,0.119403,53
+Tanzania,2020,E. Africa,Complements US / Sub China,0.0,52734165.049,0.8,0.1707317,53
+Tanzania,2021,E. Africa,Complements US / Sub China,,,,,67
+Tanzania,2022,E. Africa,Complements US / Sub China,,,,,73
+Tanzania,2023,E. Africa,Complements US / Sub China,,,,,59
+Trinidad & Tobago,2017,Caribbean,Complements China / Sub US,,,,,51
+Trinidad & Tobago,2018,Caribbean,Complements China / Sub US,,,,,60
+Trinidad & Tobago,2019,Caribbean,Complements China / Sub US,,,,,63
+Trinidad & Tobago,2020,Caribbean,Complements China / Sub US,,,,,54
+Trinidad & Tobago,2021,Caribbean,Complements China / Sub US,,,,,50
+Trinidad & Tobago,2022,Caribbean,Complements China / Sub US,,,,,64
+Trinidad & Tobago,2023,Caribbean,Complements China / Sub US,,,,,69
+Tunisia,2017,MENA,Substitutes for both,40245146.93207526,283456.6651,0.8202247,0.1460674,48
+Tunisia,2018,MENA,Substitutes for both,29768281.8759304,14201358.8978,0.7752809,0.1538462,51
+Tunisia,2019,MENA,Substitutes for both,23954942.54907824,4198964.107,0.7840909,0.1111111,61
+Tunisia,2020,MENA,Substitutes for both,0.0,8252598.443,0.7934783,0.1595745,62
+Tunisia,2021,MENA,Substitutes for both,,,,,69
+Tunisia,2022,MENA,Substitutes for both,,,,,62
+Tunisia,2023,MENA,Substitutes for both,,,,,66
+Uganda,2017,E. Africa,Complements US / Sub China,5230251.759595486,72454754.095,0.8522727,0.1590909,31
+Uganda,2018,E. Africa,Complements US / Sub China,209225.5308571775,87487967.1399,0.7945205,0.1066667,30
+Uganda,2019,E. Africa,Complements US / Sub China,12440858.306554943,95568105.805,0.816092,0.1235955,32
+Uganda,2020,E. Africa,Complements US / Sub China,0.0,77262723.79100001,0.7837838,0.1842105,34
+Uganda,2021,E. Africa,Complements US / Sub China,,,,,35
+Uganda,2022,E. Africa,Complements US / Sub China,,,,,28
+Uganda,2023,E. Africa,Complements US / Sub China,,,,,33
+Ukraine,2017,E. Europe,Complements US / Sub China,0.0,0.0,0.505618,0.4044944,48
+Ukraine,2018,E. Europe,Complements US / Sub China,155640417.639284,0.0,0.5168539,0.3956044,55
+Ukraine,2019,E. Europe,Complements US / Sub China,126524599.6719174,0.0,0.4318182,0.4111111,54
+Ukraine,2020,E. Europe,Complements US / Sub China,0.0,0.0,0.5,0.4042553,58
+Ukraine,2021,E. Europe,Complements US / Sub China,,,,,43
+Ukraine,2022,E. Europe,Complements US / Sub China,,,,,36
+Ukraine,2023,E. Europe,Complements US / Sub China,,,,,50
+Uzbekistan,2017,C. Asia,Complements China / Sub US,265916288.33832663,301370.3355,0.8255814,0.1744186,42
+Uzbekistan,2018,C. Asia,Complements China / Sub US,90016893.63093422,6825505.9607,0.835443,0.1125,45
+Uzbekistan,2019,C. Asia,Complements China / Sub US,38565290.6676254,1730703.11,0.8433735,0.1547619,26
+Uzbekistan,2020,C. Asia,Complements China / Sub US,0.0,9340066.5,0.8390805,0.1363636,56
+Uzbekistan,2021,C. Asia,Complements China / Sub US,,,,,42
+Uzbekistan,2022,C. Asia,Complements China / Sub US,,,,,42
+Uzbekistan,2023,C. Asia,Complements China / Sub US,,,,,37
+Zambia,2017,E. Africa,Complements for both,935493977.00225,22658830.885,0.8271605,0.1111111,31
+Zambia,2018,E. Africa,Complements for both,730180760.8280151,38095600.34,0.8045977,0.1123596,30
+Zambia,2019,E. Africa,Complements for both,20145.4932938239,18383703.87,0.8068182,0.1444444,20
+Zambia,2020,E. Africa,Complements for both,0.0,23011397.38,0.7763158,0.1558442,31
+Zambia,2021,E. Africa,Complements for both,,,,,41
+Zambia,2022,E. Africa,Complements for both,,,,,38
+Zambia,2023,E. Africa,Complements for both,,,,,37
