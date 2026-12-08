@@ -1,0 +1,264 @@
+---
+title: "The Missing Public: Multiple Imputation of Gallup Opinion Data"
+author: "Yi Zhao"
+date: "`r format(Sys.Date(), '%B %d, %Y')`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+Put this file and `1120_merged.csv` in the same folder, then click **Knit**.
+Figures are saved in `figures/`.
+
+# 1. Setup
+
+```{r setup}
+# install.packages(c("Amelia", "mitools", "sandwich", "ggplot2", "knitr"))   # run once
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE,
+                      fig.path = "figures/", dev = "png", dpi = 300)
+library(Amelia)
+library(mitools)
+library(sandwich)
+library(ggplot2)
+
+set.seed(20261207)
+data_file <- "1120_merged.csv"
+clustered <- TRUE   # TRUE: standard errors clustered by country; FALSE: ordinary SEs
+```
+
+# 2. Data and missingness
+
+Only 2008--2018 is used, because Gallup ratings exist only in these years.
+
+```{r data}
+dat <- read.csv(data_file, stringsAsFactors = FALSE)
+dat <- subset(dat, year >= 2008 & year <= 2018)
+
+dat$laid_us  <- log1p(dat$aid_us_godad)
+dat$laid_chn <- log1p(dat$aid_chn_godad)
+dat$lgdp     <- log(dat$gdp_usd)
+
+opinion  <- c("op_chn_gallup", "op_us_gallup")
+imp_vars <- c("iso3", "year", opinion, "vote_us", "vote_chn",
+              "laid_us", "laid_chn", "lgdp", "corrupt_vd", "effect_wb", "admin_vd")
+imp_dat <- dat[, imp_vars]
+imp_dat$iso3 <- factor(imp_dat$iso3)
+
+nrow(imp_dat)                       # country-years
+colMeans(is.na(imp_dat[, opinion])) # share missing
+```
+
+Countries never surveyed in 2008--2018:
+
+```{r never}
+never_chn <- tapply(imp_dat$op_chn_gallup, imp_dat$iso3, function(x) all(is.na(x)))
+never_us  <- tapply(imp_dat$op_us_gallup,  imp_dat$iso3, function(x) all(is.na(x)))
+names(never_chn)[never_chn]
+names(never_us)[never_us]
+```
+
+# 3. Imputation (Amelia)
+
+```{r amelia}
+bds <- cbind(match(opinion, names(imp_dat)), 0, 100)   # opinion bounded 0-100
+
+a_out <- amelia(
+  x        = imp_dat,
+  m        = 50,
+  ts       = "year",
+  cs       = "iso3",
+  polytime = 1,        # linear time trend per country
+  intercs  = FALSE,    # no country intercepts (88 countries, 11 years each)
+  lags     = opinion,
+  leads    = opinion,
+  bounds   = bds,
+  empri    = 0.01 * nrow(imp_dat),
+  p2s      = 0         # no console output while imputing
+)
+summary(a_out)
+```
+
+# 4. Diagnostics
+
+## Observed vs imputed densities
+
+```{r fig-density, fig.width=8, fig.height=4.3}
+par(mfrow = c(1, 2), mar = c(4.5, 4.5, 3, 1), oma = c(3, 0, 0, 0),
+    cex.main = 1, font.main = 1, cex.lab = 1, cex.axis = 0.9)
+pct <- round(100 * colMeans(is.na(imp_dat[, opinion])), 1)
+
+compare.density(a_out, var = "op_chn_gallup", legend = FALSE, main = "China",
+                xlab = paste0("Approval of Chinese leadership (%)\n", pct[1], "% imputed"),
+                ylab = "Density")
+compare.density(a_out, var = "op_us_gallup", legend = FALSE, main = "United States",
+                xlab = paste0("Approval of U.S. leadership (%)\n", pct[2], "% imputed"),
+                ylab = "Density")
+
+par(fig = c(0, 1, 0, 1), oma = c(0, 0, 0, 0), mar = c(0, 0, 0, 0), new = TRUE)
+plot(0, 0, type = "n", bty = "n", xaxt = "n", yaxt = "n", xlab = "", ylab = "")
+legend("bottom", legend = c("Mean of imputed values", "Observed values"),
+       col = c("indianred", "dodgerblue"), lwd = 2, horiz = TRUE, bty = "n", cex = 0.9)
+```
+
+Observed vs imputed means:
+
+```{r means}
+sapply(opinion, function(v) {
+  miss <- is.na(dat[[v]])
+  c(imputed_cells = sum(miss),
+    observed_mean = mean(dat[[v]], na.rm = TRUE),
+    imputed_mean  = mean(sapply(a_out$imputations, function(d) mean(d[[v]][miss]))))
+})
+```
+
+## Overimputation (can take a minute)
+
+```{r fig-overimpute, fig.width=8, fig.height=4.3}
+par(mfrow = c(1, 2), mar = c(4.5, 4.5, 3, 1),
+    cex.main = 1, font.main = 1, cex.lab = 1, cex.axis = 0.9)
+overimpute(a_out, var = "op_chn_gallup", main = "China",
+           xlab = "Observed approval of Chinese leadership (%)", ylab = "Imputed approval (%)")
+overimpute(a_out, var = "op_us_gallup", main = "United States",
+           xlab = "Observed approval of U.S. leadership (%)", ylab = "Imputed approval (%)")
+```
+
+## Missingness map
+
+```{r fig-missmap, fig.width=6, fig.height=8}
+missmap(a_out, vars = opinion, main = "Missing Gallup ratings, 2008-2018",
+        legend = TRUE, y.cex = 0.4, x.cex = 0.9)
+```
+
+# 5. Analysis on the imputed data
+
+The imputed values are put back into the full data, the model is estimated in each
+of the 50 data sets, and the results are pooled with Rubin's rules.
+
+```{r pool}
+form_us <- vote_us ~ op_us_gallup + op_chn_gallup + laid_us + laid_chn +
+  lgdp + corrupt_vd + factor(year)
+
+imps <- lapply(a_out$imputations, function(d) {
+  out <- dat
+  out[opinion] <- d[opinion]
+  out
+})
+
+pool_mi <- function(formula, data_list, clustered = FALSE) {
+  fits <- lapply(data_list, function(d) lm(formula, data = d))
+  if (!clustered) return(MIcombine(fits))
+  vars <- mapply(function(f, d) vcovCL(f, cluster = d$iso3),
+                 fits, data_list, SIMPLIFY = FALSE)
+  MIcombine(results = lapply(fits, coef), variances = vars)
+}
+
+pooled <- pool_mi(form_us, imps, clustered)
+summary(pooled)
+```
+
+## Listwise deletion (same window)
+
+```{r listwise}
+cc     <- subset(dat, !is.na(op_chn_gallup) & !is.na(op_us_gallup))
+fit_cc <- lm(form_us, data = cc)
+se_mi  <- sqrt(diag(vcov(pooled)))
+se_cc  <- sqrt(diag(if (clustered) vcovCL(fit_cc, cluster = cc$iso3) else vcov(fit_cc)))
+
+main_terms  <- c("op_us_gallup", "op_chn_gallup", "laid_us", "laid_chn", "lgdp", "corrupt_vd")
+term_labels <- c("U.S. approval", "China approval", "U.S. aid (log)",
+                 "China aid (log)", "GDP (log)", "Corruption (V-Dem)")
+idx <- match(main_terms, names(coef(pooled)))
+
+comp <- data.frame(
+  term       = main_terms,
+  MI_est     = coef(pooled)[main_terms],
+  MI_se      = se_mi[main_terms],
+  MI_fmi_pct = round(100 * pooled$missinfo[idx]),
+  LW_est     = coef(fit_cc)[main_terms],
+  LW_se      = se_cc[main_terms],
+  row.names  = NULL
+)
+knitr::kable(comp, digits = 5)
+```
+
+## Coefficient plot
+
+Effects are for +1 SD in each variable, measured in SD of `vote_us`.
+
+```{r fig-coef, fig.width=7, fig.height=4}
+scale_by <- sapply(dat[main_terms], sd, na.rm = TRUE) / sd(dat$vote_us)
+
+std_df <- function(b, se, method) {
+  data.frame(term = main_terms, method = method,
+             est = b[main_terms] * scale_by,
+             lo  = (b[main_terms] - 1.96 * se[main_terms]) * scale_by,
+             hi  = (b[main_terms] + 1.96 * se[main_terms]) * scale_by,
+             row.names = NULL)
+}
+plot_dat <- rbind(std_df(coef(pooled), se_mi, "Multiple imputation"),
+                  std_df(coef(fit_cc), se_cc, "Listwise deletion"))
+plot_dat$term <- factor(plot_dat$term, levels = rev(main_terms), labels = rev(term_labels))
+
+ggplot(plot_dat, aes(x = est, y = term, color = method, shape = method)) +
+  geom_vline(xintercept = 0, linetype = "dashed", color = "grey50") +
+  geom_pointrange(aes(xmin = lo, xmax = hi), position = position_dodge(width = 0.5)) +
+  labs(x = "Effect of +1 SD in the variable (in SD of vote_us)",
+       y = NULL, color = NULL, shape = NULL) +
+  theme_minimal(base_size = 11) +
+  theme(legend.position = "bottom")
+```
+
+# 6. Robustness
+
+## Without never-surveyed countries
+
+```{r never-check}
+never <- union(names(never_chn)[never_chn], names(never_us)[never_us])
+imps_sub   <- lapply(imps, function(d) d[!(d$iso3 %in% never), ])
+pooled_sub <- pool_mi(form_us, imps_sub, clustered)
+summary(pooled_sub)
+```
+
+## Missing-not-at-random sensitivity
+
+Imputed opinion values are shifted by `delta` points (kept within 0--100).
+
+```{r fig-mnar, fig.width=7, fig.height=3.5}
+miss <- lapply(dat[opinion], is.na)
+shift <- function(d, k) {
+  for (v in opinion) d[[v]][miss[[v]]] <- pmin(pmax(d[[v]][miss[[v]]] + k, 0), 100)
+  d
+}
+
+sens <- do.call(rbind, lapply(c(-10, -5, 0, 5, 10), function(k) {
+  p   <- pool_mi(form_us, lapply(imps, shift, k = k), clustered)
+  est <- coef(p)[opinion]
+  se  <- sqrt(diag(vcov(p)))[opinion]
+  data.frame(delta = k, term = opinion,
+             est = est * scale_by[opinion],
+             lo  = (est - 1.96 * se) * scale_by[opinion],
+             hi  = (est + 1.96 * se) * scale_by[opinion],
+             row.names = NULL)
+}))
+sens$term <- factor(sens$term, levels = opinion, labels = c("China approval", "U.S. approval"))
+
+ggplot(sens, aes(x = delta, y = est)) +
+  geom_hline(yintercept = 0, linetype = "dashed", color = "grey50") +
+  geom_ribbon(aes(ymin = lo, ymax = hi), alpha = 0.2) +
+  geom_line() + geom_point() +
+  facet_wrap(~ term) +
+  labs(x = "Shift added to imputed opinion values (points)",
+       y = "Effect of +1 SD (in SD of vote_us)") +
+  theme_minimal(base_size = 11)
+```
+
+# Notes
+
+- Only the model variables and helpful covariates are in the imputation model. Do not add the election variables (about 82% missing).
+- If the final model has interactions or squared terms, create them before imputation and add them to `imp_dat`.
+- `intercs = TRUE` adds a country intercept (88 extra parameters). It may be unstable with 11 years per country.
+
+```{r session}
+sessionInfo()
+```
